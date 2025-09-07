@@ -1,0 +1,13 @@
+Appliance,Quantity,Hours/Day,Monthly(kWh),Cost(RM),CO2(kg)
+Refrigerator,1,24.00,111.60,67.96,84.59
+LED Light,5,9.00,11.16,6.80,8.46
+Television,1,4.00,13.64,8.31,10.34
+Laptop,3,6.00,36.27,22.09,27.49
+Desktop Computer,1,4.00,13.64,8.31,10.34
+microwave Oven,1,1.00,34.10,20.77,25.85
+Washing Machine,1,1.00,20.15,12.27,15.27
+Air Conditioner,3,6.00,641.70,390.80,486.41
+Instant Shower Heater,2,0.15,20.46,12.46,15.51
+Ceilling Fan,4,8.00,54.56,33.23,41.36
+Wifi Router,1,24.00,5.95,3.62,4.51
+Total,,,,963.23,586.61
